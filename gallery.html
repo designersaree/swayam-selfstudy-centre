@@ -3,293 +3,208 @@
 
 <head>
 
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="viewport"
-content="width=device-width,initial-scale=1.0">
+    <title>Gallery | स्वयं Study Centre & Library Patna</title>
 
-<title>
+    <meta name="description"
+        content="स्वयं Study Centre & Library, जगदेव पथ पटना की आधुनिक लाइब्रेरी, प्रीमियम स्टडी डेस्क, AC रीडिंग हॉल एवं अध्ययन सुविधाओं की फोटो गैलरी।">
 
-गैलरी | स्वयं Study Centre & Library | पटना
+    <meta name="keywords"
+        content="Patna Library, Study Centre Gallery, Reading Hall, BPSC Library, UPSC Study Centre">
 
-</title>
+    <meta name="author" content="Swayam Study Centre">
 
-<meta name="description"
-content="स्वयं Study Centre & Library की आधुनिक Gallery देखें। Premium Study Desk, Reading Hall, Smart Library, Coffee Corner एवं Library Tour Video।">
+    <!-- Bootstrap -->
 
-<meta name="keywords"
-content="Library Gallery Patna, Study Centre Patna, Reading Hall, Smart Study Desk">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
-<link rel="canonical"
-href="https://swayamself.netlify.app/gallery.html">
+    <!-- Font Awesome -->
 
-<link
-href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-<link
-rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Custom CSS -->
 
-<link
-href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 
-<style>
-
-body{
-
-font-family:Poppins,sans-serif;
-
-background:#f8f9fa;
-
-}
-
-.hero{
-
-background:linear-gradient(135deg,#0d6efd,#004aad);
-
-padding:100px 0;
-
-color:white;
-
-}
-
-.hero h1{
-
-font-size:55px;
-
-font-weight:700;
-
-}
-
-.section-title{
-
-font-size:42px;
-
-font-weight:700;
-
-}
-
-.gallery-card{
-
-background:#fff;
-
-border-radius:18px;
-
-overflow:hidden;
-
-box-shadow:0 10px 30px rgba(0,0,0,.12);
-
-transition:.4s;
-
-height:100%;
-
-}
-
-.gallery-card:hover{
-
-transform:translateY(-8px);
-
-}
-
-.gallery-card img{
-
-width:100%;
-
-height:320px;
-
-object-fit:cover;
-
-transition:.4s;
-
-}
-
-.gallery-card:hover img{
-
-transform:scale(1.06);
-
-}
-
-.gallery-title{
-
-padding:20px;
-
-font-size:22px;
-
-font-weight:600;
-
-text-align:center;
-
-}
-
-</style>
+    <link rel="icon" href="images/swayam-study-centre.png">
 
 </head>
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<!-- ===========================
+NAVBAR
+=========================== -->
 
-<div class="container">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
 
-<a class="navbar-brand fw-bold fs-3"
+    <div class="container">
 
-href="index.html">
+        <a class="navbar-brand fw-bold" href="index.html">
 
-स्वयं
+            <img src="images/swayam-study-centre.png"
+                width="45"
+                class="me-2">
 
-</a>
+            स्वयं Study Centre
 
-<button
+        </a>
 
-class="navbar-toggler"
+        <button class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
 
-data-bs-toggle="collapse"
+            <span class="navbar-toggler-icon"></span>
 
-data-bs-target="#menu">
+        </button>
 
-<span class="navbar-toggler-icon"></span>
+        <div class="collapse navbar-collapse"
+            id="navbarNav">
 
-</button>
+            <ul class="navbar-nav ms-auto">
 
-<div class="collapse navbar-collapse"
+                <li class="nav-item">
 
-id="menu">
+                    <a class="nav-link"
+                        href="index.html">Home</a>
 
-<ul class="navbar-nav ms-auto">
+                </li>
 
-<li class="nav-item">
+                <li class="nav-item">
 
-<a class="nav-link"
+                    <a class="nav-link"
+                        href="about.html">About</a>
 
-href="index.html">
+                </li>
 
-होम
+                <li class="nav-item">
 
-</a>
+                    <a class="nav-link"
+                        href="facilities.html">Facilities</a>
 
-</li>
+                </li>
 
-<li class="nav-item">
+                <li class="nav-item">
 
-<a class="nav-link"
+                    <a class="nav-link active"
+                        href="gallery.html">Gallery</a>
 
-href="about.html">
+                </li>
 
-हमारे बारे में
+                <li class="nav-item">
 
-</a>
+                    <a class="nav-link"
+                        href="courses.html">Courses</a>
 
-</li>
+                </li>
 
-<li class="nav-item">
+                <li class="nav-item">
 
-<a class="nav-link"
+                    <a class="nav-link"
+                        href="contact.html">Contact</a>
 
-href="facilities.html">
+                </li>
 
-सुविधाएँ
+            </ul>
 
-</a>
+        </div>
 
-</li>
-
-<li class="nav-item">
-
-<a class="nav-link active"
-
-href="gallery.html">
-
-गैलरी
-
-</a>
-
-</li>
-
-<li class="nav-item">
-
-<a class="nav-link"
-
-href="register.html">
-
-रजिस्ट्रेशन
-
-</a>
-
-</li>
-
-<li class="nav-item">
-
-<a class="nav-link"
-
-href="contact.html">
-
-संपर्क
-
-</a>
-
-</li>
-
-</ul>
-
-</div>
-
-</div>
+    </div>
 
 </nav>
 
-<section class="hero">
+<!-- ===========================
+PAGE HEADER
+=========================== -->
 
-<div class="container text-center">
+<section class="bg-success text-white text-center py-5">
 
-<h1>
+    <div class="container">
 
-📸 स्वयं गैलरी
+        <h1 class="display-4 fw-bold">
 
-</h1>
+            हमारी Gallery
 
-<p class="lead">
+        </h1>
 
-हमारे आधुनिक अध्ययन वातावरण की झलक
+        <p class="lead">
 
-</p>
+            स्वयं Study Centre & Library की आधुनिक सुविधाएँ
 
-</div>
+        </p>
+
+    </div>
 
 </section>
+
+<!-- ===========================
+GALLERY START
+=========================== -->
 
 <section class="py-5">
 
 <div class="container">
 
-<div class="text-center mb-5">
+<div class="row g-4">
+    <!-- ===========================
+GALLERY ROW 1
+=========================== -->
 
-<h2 class="section-title">
+<div class="col-lg-6 col-md-6">
 
-स्टडी सेंटर की झलक
+<div class="card shadow border-0 h-100">
 
-</h2>
+<img src="images/swayam-study-centre.png"
+class="card-img-top"
+style="height:380px;object-fit:cover;"
+alt="Swayam Study Centre">
+
+<div class="card-body">
+
+<h4 class="fw-bold">
+
+🏢 स्वयं Study Centre
+
+</h4>
 
 <p>
 
-हमारी आधुनिक लाइब्रेरी एवं स्टडी सेंटर की तस्वीरें
+हमारा आधुनिक एवं आकर्षक प्रवेश द्वार।
 
 </p>
 
 </div>
 
-<div class="row g-4">
+</div>
 
-<div class="col-lg-6">
+</div>
 
-<div class="gallery-card">
+<div class="col-lg-6 col-md-6">
 
-<img src="images/library-gallery.png">
+<div class="card shadow border-0 h-100">
 
-<div class="gallery-title">
+<img src="images/library-gallery1.png"
+class="card-img-top"
+style="height:380px;object-fit:cover;"
+alt="Library">
 
-स्वयं लाइब्रेरी
+<div class="card-body">
+
+<h4 class="fw-bold">
+
+📚 Library Gallery
+
+</h4>
+
+<p>
+
+शांत एवं प्रेरणादायक अध्ययन वातावरण।
+
+</p>
 
 </div>
 
@@ -297,47 +212,61 @@ href="contact.html">
 
 </div>
 
-<div class="col-lg-6">
+<!-- ===========================
+GALLERY ROW 2
+=========================== -->
 
-<div class="gallery-card">
+<div class="col-lg-6 col-md-6">
 
-<img src="images/reading-hall.png">
+<div class="card shadow border-0 h-100">
 
-<div class="gallery-title">
+<img src="images/reading-hall1.png"
+class="card-img-top"
+style="height:380px;object-fit:cover;"
+alt="Reading Hall">
 
-रीडिंग हॉल
+<div class="card-body">
+
+<h4 class="fw-bold">
+
+❄️ AC Reading Hall
+
+</h4>
+
+<p>
+
+24×7 शांत एवं आरामदायक अध्ययन सुविधा।
+
+</p>
+
+</div>
 
 </div>
 
 </div>
 
-</div>
+<div class="col-lg-6 col-md-6">
 
-<div class="col-lg-6">
+<div class="card shadow border-0 h-100">
 
-<div class="gallery-card">
+<img src="images/premium-study-desk.png"
+class="card-img-top"
+style="height:380px;object-fit:cover;"
+alt="Premium Desk">
 
-<img src="images/premium-study-desk.png">
+<div class="card-body">
 
-<div class="gallery-title">
+<h4 class="fw-bold">
 
-स्मार्ट स्टडी टेबल
+💻 Premium Study Desk
 
-</div>
+</h4>
 
-</div>
+<p>
 
-</div>
+Laptop Stand, Mobile Stand और Drawer Organizer सहित आधुनिक अध्ययन टेबल।
 
-<div class="col-lg-6">
-
-<div class="gallery-card">
-
-<img src="images/library-gallery1.png">
-
-<div class="gallery-title">
-
-Library Brochure
+</p>
 
 </div>
 
@@ -351,8 +280,10 @@ Library Brochure
 
 </section>
 
-<!-- PART-2 STARTS BELOW -->
- <!-- ==========================================
+<!-- ===========================
+PART 3 STARTS HERE
+=========================== -->
+<!-- ==========================================
 LIBRARY TOUR VIDEO
 ========================================== -->
 
@@ -362,15 +293,15 @@ LIBRARY TOUR VIDEO
 
 <div class="text-center mb-5">
 
-<h2 class="section-title">
+<h2 class="display-5 fw-bold">
 
-🎥 स्वयं Study Centre का वीडियो टूर
+🎥 स्वयं Study Centre Video Tour
 
 </h2>
 
-<p class="text-muted">
+<p class="lead">
 
-हमारी लाइब्रेरी और आधुनिक अध्ययन वातावरण का वीडियो देखें।
+हमारी आधुनिक लाइब्रेरी का वीडियो देखें
 
 </p>
 
@@ -383,9 +314,9 @@ LIBRARY TOUR VIDEO
 <div class="ratio ratio-16x9 shadow rounded">
 
 <iframe
-src="https://www.youtube.com/embed/SJw4rXA48uc?si=O8xwn1xePJgNJMiL"
+src="https://www.youtube.com/embed/SJw4rXA48uc"
 title="Swayam Study Centre"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
 allowfullscreen>
 
 </iframe>
@@ -396,207 +327,13 @@ allowfullscreen>
 
 <div class="col-lg-5">
 
-<h3>
+<h3 class="fw-bold mb-4">
 
-📚 स्वयं Study Centre & Library
+📚 Library Highlights
 
 </h3>
 
-<p>
-
-हमारी आधुनिक लाइब्रेरी में उपलब्ध हैं—
-
-</p>
-
-<ul class="list-group">
-
-<li class="list-group-item">
-
-✅ प्रीमियम स्टडी डेस्क
-
-</li>
-
-<li class="list-group-item">
-
-✅ एर्गोनोमिक चेयर
-
-</li>
-
-<li class="list-group-item">
-
-✅ हाई स्पीड Wi-Fi
-
-</li>
-
-<li class="list-group-item">
-
-✅ प्रीमियम बुक शेल्फ
-
-</li>
-
-<li class="list-group-item">
-
-✅ शांत अध्ययन वातावरण
-
-</li>
-
-<li class="list-group-item">
-
-✅ Daily Current Affairs
-
-</li>
-
-</ul>
-
-<a
-href="https://www.youtube.com/@SwayamStudyBPSC"
-target="_blank"
-class="btn btn-danger btn-lg mt-4">
-
-<i class="fab fa-youtube"></i>
-
-YouTube Channel देखें
-
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- ==========================================
-GOOGLE MAP
-========================================== -->
-
-<section class="py-5">
-
-<div class="container">
-
-<div class="text-center mb-5">
-
-<h2 class="section-title">
-
-📍 हमारा पता
-
-</h2>
-
-<p>
-
-आदित्य नगर, जगदेव पथ, पटना
-
-</p>
-
-</div>
-
-<div class="ratio ratio-16x9 shadow rounded">
-
-<iframe
-
-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14392.370947003677!2d85.05524667541829!3d25.601834493273024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed573ec0798a63%3A0x7c4c003b0e8df3a4!2sADITYA%20NAGAR!5e0!3m2!1sen!2sin!4v1785825486649!5m2!1sen!2sin"
-
-style="border:0;"
-
-loading="lazy"
-
-allowfullscreen>
-
-</iframe>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- ==========================================
-ADMISSION
-========================================== -->
-
-<section class="py-5 bg-success text-white text-center">
-
-<div class="container">
-
-<h2>
-
-🎓 सितंबर 2026 से प्रवेश प्रारम्भ
-
-</h2>
-
-<p class="lead">
-
-आज ही रजिस्टर करें और अपनी सीट सुरक्षित करें।
-
-</p>
-
-<a
-
-href="register.html"
-
-class="btn btn-warning btn-lg me-3">
-
-रजिस्टर करें
-
-</a>
-
-<a
-
-href="https://wa.me/919905890763"
-
-target="_blank"
-
-class="btn btn-light btn-lg">
-
-<i class="fab fa-whatsapp"></i>
-
-WhatsApp करें
-
-</a>
-
-</div>
-
-</section>
-
-<!-- ==========================
-PART-3 STARTS BELOW
-========================== -->
-<!-- ==========================================
-CONTACT CTA
-========================================== -->
-
-<section class="py-5">
-
-<div class="container">
-
-<div class="row align-items-center">
-
-<div class="col-lg-6">
-
-<img src="images/library-gallery.png"
-
-class="img-fluid rounded shadow"
-
-alt="Swayam Study Centre">
-
-</div>
-
-<div class="col-lg-6">
-
-<h2 class="fw-bold">
-
-📚 स्वयं Study Centre & Library
-
-</h2>
-
-<p class="lead">
-
-एक शांत, आधुनिक एवं प्रेरणादायक अध्ययन वातावरण जहाँ आप BPSC, UPSC, SSC, Banking, Railway तथा अन्य प्रतियोगी परीक्षाओं की तैयारी पूरे Focus के साथ कर सकते हैं।
-
-</p>
-
-<ul class="list-group mb-4">
+<ul class="list-group shadow">
 
 <li class="list-group-item">
 
@@ -618,33 +355,237 @@ alt="Swayam Study Centre">
 
 <li class="list-group-item">
 
-✅ Daily Current Affairs
+✅ Individual Charging Point
 
 </li>
 
 <li class="list-group-item">
 
-✅ Premium Notes & PYQs
+✅ CCTV Security
+
+</li>
+
+<li class="list-group-item">
+
+✅ Peaceful Study Environment
 
 </li>
 
 </ul>
 
+<a href="https://www.youtube.com/@SwayamStudyBPSC"
+
+target="_blank"
+
+class="btn btn-danger btn-lg mt-4">
+
+<i class="fab fa-youtube"></i>
+
+Visit YouTube Channel
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+OUR FACILITIES
+========================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="display-5 fw-bold">
+
+⭐ हमारी सुविधाएँ
+
+</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card border-0 shadow h-100 text-center p-4">
+
+<i class="fas fa-wifi fa-3x text-success mb-3"></i>
+
+<h4>High Speed Wi-Fi</h4>
+
+<p>
+
+तेज़ इंटरनेट के साथ बिना रुकावट पढ़ाई।
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card border-0 shadow h-100 text-center p-4">
+
+<i class="fas fa-chair fa-3x text-primary mb-3"></i>
+
+<h4>Ergonomic Chairs</h4>
+
+<p>
+
+लंबे समय तक आरामदायक अध्ययन।
+
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card border-0 shadow h-100 text-center p-4">
+
+<i class="fas fa-video fa-3x text-danger mb-3"></i>
+
+<h4>24×7 CCTV</h4>
+
+<p>
+
+सुरक्षित एवं शांत वातावरण।
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+CALL TO ACTION
+========================================== -->
+
+<section class="py-5 bg-success text-white text-center">
+
+<div class="container">
+
+<h2 class="display-5 fw-bold">
+
+🎓 Admission Open
+
+</h2>
+
+<p class="lead">
+
+आज ही स्वयं Study Centre & Library से जुड़ें।
+
+</p>
+
 <a href="register.html"
 
-class="btn btn-primary btn-lg me-3">
+class="btn btn-warning btn-lg me-3">
 
-अभी रजिस्टर करें
+Register Now
 
 </a>
+
+<a href="https://wa.me/919905890763"
+
+target="_blank"
+
+class="btn btn-light btn-lg">
+
+<i class="fab fa-whatsapp"></i>
+
+WhatsApp
+
+</a>
+
+</div>
+
+</section>
+
+<!-- ==========================================
+PART 4 STARTS BELOW
+========================================== -->
+<!-- ==========================================
+CONTACT & LOCATION
+========================================== -->
+
+<section class="py-5">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-5">
+
+<h2 class="fw-bold mb-4">
+
+📍 Contact Us
+
+</h2>
+
+<p>
+
+<strong>📍 Address</strong><br>
+
+Aditya Nagar, Jagdeo Path,<br>
+
+Patna, Bihar
+
+</p>
+
+<p>
+
+<strong>📞 Phone</strong><br>
+
++91 9905890763
+
+</p>
+
+<p>
+
+<strong>✉ Email</strong><br>
+
+info@swayamself.net
+
+</p>
 
 <a href="contact.html"
+class="btn btn-primary btn-lg">
 
-class="btn btn-outline-primary btn-lg">
-
-संपर्क करें
+Contact Now
 
 </a>
+
+</div>
+
+<div class="col-lg-7">
+
+<div class="ratio ratio-16x9 shadow rounded">
+
+<iframe
+src="https://www.google.com/maps?q=Jagdeo+Path+Patna&output=embed"
+style="border:0;"
+loading="lazy"
+allowfullscreen>
+
+</iframe>
+
+</div>
 
 </div>
 
@@ -666,15 +607,17 @@ FOOTER
 
 <div class="col-lg-4">
 
-<h4>
+<h3>
 
-स्वयं Study Centre
+📚 स्वयं Study Centre
 
-</h4>
+</h3>
 
 <p>
 
-प्रतियोगी परीक्षाओं की तैयारी के लिए आधुनिक एवं शांत अध्ययन केन्द्र।
+Premium Library & Study Centre for
+
+BPSC • UPSC • SSC • Banking • Railway
 
 </p>
 
@@ -682,85 +625,23 @@ FOOTER
 
 <div class="col-lg-4">
 
-<h5>
+<h4>
 
-त्वरित लिंक
+Quick Links
 
-</h5>
+</h4>
 
 <ul class="list-unstyled">
 
-<li>
+<li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
 
-<a href="index.html"
+<li><a href="about.html" class="text-white text-decoration-none">About</a></li>
 
-class="text-white text-decoration-none">
+<li><a href="facilities.html" class="text-white text-decoration-none">Facilities</a></li>
 
-होम
+<li><a href="gallery.html" class="text-white text-decoration-none">Gallery</a></li>
 
-</a>
-
-</li>
-
-<li>
-
-<a href="about.html"
-
-class="text-white text-decoration-none">
-
-हमारे बारे में
-
-</a>
-
-</li>
-
-<li>
-
-<a href="facilities.html"
-
-class="text-white text-decoration-none">
-
-सुविधाएँ
-
-</a>
-
-</li>
-
-<li>
-
-<a href="gallery.html"
-
-class="text-white text-decoration-none">
-
-गैलरी
-
-</a>
-
-</li>
-
-<li>
-
-<a href="blog.html"
-
-class="text-white text-decoration-none">
-
-ब्लॉग
-
-</a>
-
-</li>
-
-<li>
-
-<a href="contact.html"
-
-class="text-white text-decoration-none">
-
-संपर्क
-
-</a>
-
-</li>
+<li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
 
 </ul>
 
@@ -768,33 +649,13 @@ class="text-white text-decoration-none">
 
 <div class="col-lg-4">
 
-<h5>
+<h4>
 
-संपर्क करें
+Follow Us
 
-</h5>
+</h4>
 
-<p>
-
-📍 आदित्य नगर, जगदेव पथ, पटना
-
-</p>
-
-<p>
-
-📞 +91 9905890763
-
-</p>
-
-<p>
-
-✉️ info@swayamself.net
-
-</p>
-
-<a
-
-href="https://www.youtube.com/@SwayamStudyBPSC"
+<a href="https://www.youtube.com/@SwayamStudyBPSC"
 
 target="_blank"
 
@@ -804,9 +665,7 @@ class="btn btn-danger me-2">
 
 </a>
 
-<a
-
-href="https://wa.me/919905890763"
+<a href="https://wa.me/919905890763"
 
 target="_blank"
 
@@ -824,7 +683,9 @@ class="btn btn-success">
 
 <div class="text-center">
 
-© 2026 स्वयं Study Centre & Library | All Rights Reserved
+© 2026 Swayam Study Centre & Library
+
+All Rights Reserved.
 
 </div>
 
@@ -833,12 +694,10 @@ class="btn btn-success">
 </footer>
 
 <!-- ==========================================
-WHATSAPP FLOATING BUTTON
+WHATSAPP FLOAT BUTTON
 ========================================== -->
 
-<a
-
-href="https://wa.me/919905890763?text=नमस्ते,%20मुझे%20स्वयं%20Study%20Centre%20के%20बारे%20में%20जानकारी%20चाहिए।"
+<a href="https://wa.me/919905890763"
 
 target="_blank"
 
@@ -846,31 +705,26 @@ style="
 position:fixed;
 right:20px;
 bottom:20px;
-width:60px;
-height:60px;
-border-radius:50%;
+width:65px;
+height:65px;
 background:#25D366;
 color:white;
+border-radius:50%;
 display:flex;
 justify-content:center;
 align-items:center;
-font-size:30px;
+font-size:32px;
 text-decoration:none;
 box-shadow:0 10px 25px rgba(0,0,0,.3);
-z-index:9999;
-">
+z-index:9999;">
 
 <i class="fab fa-whatsapp"></i>
 
 </a>
 
-<!-- ==========================================
-SCROLL TO TOP
-========================================== -->
+<!-- Scroll To Top -->
 
-<button
-
-id="topBtn"
+<button id="topBtn"
 
 class="btn btn-primary"
 
@@ -878,8 +732,7 @@ style="
 position:fixed;
 right:20px;
 bottom:95px;
-display:none;
-">
+display:none;">
 
 <i class="fa-solid fa-arrow-up"></i>
 
@@ -901,7 +754,7 @@ topBtn.style.display="none";
 
 }
 
-}
+};
 
 topBtn.onclick=function(){
 
@@ -913,34 +766,17 @@ behavior:"smooth"
 
 });
 
-}
+};
 
 </script>
+
+<!-- Bootstrap -->
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- ==========================================
-LOCAL BUSINESS SEO
-========================================== -->
+<!-- Custom JS -->
 
-<script type="application/ld+json">
-
-{
-"@context":"https://schema.org",
-"@type":"Library",
-"name":"Swayam Study Centre & Library",
-"url":"https://swayamself.netlify.app",
-"telephone":"+91-9905890763",
-"address":{
-"@type":"PostalAddress",
-"streetAddress":"Aditya Nagar, Jagdeo Path",
-"addressLocality":"Patna",
-"addressRegion":"Bihar",
-"addressCountry":"IN"
-}
-}
-
-</script>
+<script src="js/script.js"></script>
 
 </body>
 
