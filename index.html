@@ -2,6 +2,7 @@
 <html lang="hi">
 
 <head>
+<meta charset="UTF-8">
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y1MKQH1CG8"></script>
 
@@ -14,7 +15,6 @@
 </script>
 <meta name="google-site-verification" content="AEbjZS0ov6vv9Dkf6wL35ul7ZXsVsfxJWF_Nt8CFyVE" />
 <meta name="google-site-verification" content="c5cDGABJEWZ-8PFDz0qi_DsTThsjVOmnAZ-0X9-DQaY" />
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Swayam Study Centre & Library | AC Library in Jagdeo Path, Patna</title>
@@ -97,7 +97,7 @@ width:90%;
 z-index:5;
 }
 
-.hero-content h1{
+.hero-content h1, .hero-content .hero-title{
 font-size:65px;
 font-weight:800;
 }
@@ -112,6 +112,22 @@ padding:15px 40px;
 font-size:20px;
 border-radius:50px;
 margin-top:25px;
+}
+
+
+main img.img-fluid {
+  height: auto;
+}
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #b65d00;
+  outline-offset: 3px;
+}
+@media (max-width: 767px) {
+  .hero-slider img { height: 540px; }
+  .hero-content h1, .hero-content .hero-title { font-size: clamp(30px, 7vw, 44px); }
+  .hero-content p { font-size: 17px; }
+  .hero-content .badge { white-space: normal; }
+  .hero-btn { font-size: 16px; padding: 12px 22px; margin-top: 14px; }
 }
 
 </style>
@@ -147,7 +163,7 @@ margin-top:25px;
 NAVBAR
 =========================== -->
 
-<nav class="navbar navbar-expand-lg sticky-top">
+<nav class="navbar navbar-expand-lg sticky-top" aria-label="Main navigation">
 
 <div class="container">
 
@@ -160,7 +176,7 @@ NAVBAR
 <button class="navbar-toggler bg-light"
 type="button"
 data-bs-toggle="collapse"
-data-bs-target="#menu">
+data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
 
 <span class="navbar-toggler-icon"></span>
 
@@ -221,6 +237,8 @@ id="menu">
 
 </nav>
 
+<main id="main-content">
+
 <!-- ===========================
 PREMIUM HERO SLIDER
 =========================== -->
@@ -235,7 +253,7 @@ data-bs-ride="carousel">
 
 <img src="images/landing-poster.jpeg"
 class="d-block w-100"
-alt="Swayam Study Centre">
+alt="Swayam Study Centre" fetchpriority="high" loading="eager" decoding="async">
 
 <div class="hero-content">
 
@@ -271,9 +289,8 @@ Book Your Seat
 
 <div class="carousel-item">
 
-<img src="images/library-gallery.png"
-class="d-block w-100"
-alt="Library">
+<img src="images/library-gallery.webp"
+class="d-block w-100" alt="Swayam Study Centre library interior and study cabins in Patna" width="941" height="1672" loading="lazy" decoding="async">
 
 <div class="hero-content">
 
@@ -283,11 +300,11 @@ Premium Reading Environment
 
 </span>
 
-<h1>
+<h2 class="hero-title">
 
 Focused Learning Space
 
-</h1>
+</h2>
 
 <p>
 
@@ -310,9 +327,8 @@ View Gallery
 
 <div class="carousel-item">
 
-<img src="images/reading-hall.png"
-class="d-block w-100"
-alt="Reading Hall">
+<img src="images/reading-hall.webp"
+class="d-block w-100" alt="Individual study cubicles and reading hall at Swayam Library" width="940" height="1674" loading="lazy" decoding="async">
 
 <div class="hero-content">
 
@@ -322,11 +338,11 @@ Comfort & Productivity
 
 </span>
 
-<h1>
+<h2 class="hero-title">
 
 Modern Reading Hall
 
-</h1>
+</h2>
 
 <p>
 
@@ -349,9 +365,8 @@ Explore Facilities
 
 <div class="carousel-item">
 
-<img src="images/premium-study-desk.png"
-class="d-block w-100"
-alt="Premium Desk">
+<img src="images/premium-study-desk.webp"
+class="d-block w-100" alt="Private study desk with LED lighting and overhead bookshelf" width="940" height="1674" loading="lazy" decoding="async">
 
 <div class="hero-content">
 
@@ -361,11 +376,11 @@ Everything On One Table
 
 </span>
 
-<h1>
+<h2 class="hero-title">
 
 Smart Study Desk
 
-</h1>
+</h2>
 
 <p>
 
@@ -389,7 +404,7 @@ Join Today
 <button class="carousel-control-prev"
 type="button"
 data-bs-target="#heroSlider"
-data-bs-slide="prev">
+data-bs-slide="prev" aria-label="Previous slide">
 
 <span class="carousel-control-prev-icon"></span>
 
@@ -398,7 +413,7 @@ data-bs-slide="prev">
 <button class="carousel-control-next"
 type="button"
 data-bs-target="#heroSlider"
-data-bs-slide="next">
+data-bs-slide="next" aria-label="Next slide">
 
 <span class="carousel-control-next-icon"></span>
 
@@ -411,7 +426,7 @@ data-bs-slide="next">
 <div class="container">
 
 <div class="text-center mb-4">
-<h5 class="text-success">SPECIAL OPENING OFFER</h5>
+<p class="h5 text-success fw-bold">SPECIAL OPENING OFFER</p>
 <h2 class="fw-bold">Choose Your Study Plan</h2>
 </div>
 
@@ -420,13 +435,13 @@ data-bs-slide="next">
 <div class="col-md-5">
 <div class="card shadow border-success p-4 text-center h-100">
 <h3>6 Hours</h3>
-<h1 class="text-success fw-bold">₹999</h1>
+<p class="h1 text-success fw-bold">₹999</p>
 <p>Per Month</p>
 <hr>
 <p>Morning: 8 AM – 2 PM</p>
 <p>Evening: 2 PM – 8 PM</p>
 <a href="https://wa.me/919905890763?text=Interested%20in%206%20Hours%20Plan"
-class="btn btn-success">
+class="btn btn-success" aria-label="Enquire Now on WhatsApp for 6 Hours">
 Enquire Now on WhatsApp
 </a>
 </div>
@@ -435,13 +450,13 @@ Enquire Now on WhatsApp
 <div class="col-md-5">
 <div class="card shadow border-success p-4 text-center h-100">
 <h3>12 Hours</h3>
-<h1 class="text-success fw-bold">₹1,999</h1>
+<p class="h1 text-success fw-bold">₹1,999</p>
 <p>Per Month</p>
 <hr>
 <p>Full Day: 8 AM – 8 PM</p>
 <p>Premium Study Environment</p>
 <a href="https://wa.me/919905890763?text=Interested%20in%2012%20Hours%20Plan"
-class="btn btn-success">
+class="btn btn-success" aria-label="Enquire Now on WhatsApp for 12 Hours">
 Enquire Now on WhatsApp
 </a>
 </div>
@@ -479,9 +494,9 @@ Patna का आधुनिक एवं शांत अध्ययन के
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-wifi fa-3x text-success mb-3"></i>
+<i class="fas fa-wifi fa-3x text-success mb-3" aria-hidden="true"></i>
 
-<h4>High Speed WiFi</h4>
+<h3 class="h4">High Speed WiFi</h3>
 
 <p>तेज़ इंटरनेट के साथ बिना रुकावट पढ़ाई।</p>
 
@@ -493,9 +508,9 @@ Patna का आधुनिक एवं शांत अध्ययन के
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-snowflake fa-3x text-primary mb-3"></i>
+<i class="fas fa-snowflake fa-3x text-primary mb-3" aria-hidden="true"></i>
 
-<h4>Fully AC</h4>
+<h3 class="h4">Fully AC</h3>
 
 <p>आरामदायक एवं शांत वातावरण।</p>
 
@@ -507,9 +522,9 @@ Patna का आधुनिक एवं शांत अध्ययन के
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-video fa-3x text-danger mb-3"></i>
+<i class="fas fa-video fa-3x text-danger mb-3" aria-hidden="true"></i>
 
-<h4>CCTV Security</h4>
+<h3 class="h4">CCTV Security</h3>
 
 <p>24×7 सुरक्षा एवं निगरानी।</p>
 
@@ -521,9 +536,9 @@ Patna का आधुनिक एवं शांत अध्ययन के
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-bolt fa-3x text-warning mb-3"></i>
+<i class="fas fa-bolt fa-3x text-warning mb-3" aria-hidden="true"></i>
 
-<h4>Power Backup</h4>
+<h3 class="h4">Power Backup</h3>
 
 <p>बिजली जाने पर भी पढ़ाई जारी।</p>
 
@@ -549,7 +564,7 @@ STATISTICS
 
 <div class="col-md-3">
 
-<h1 class="display-4 fw-bold">500+</h1>
+<p class="display-4 fw-bold">500+</p>
 
 <p>Students</p>
 
@@ -557,7 +572,7 @@ STATISTICS
 
 <div class="col-md-3">
 
-<h1 class="display-4 fw-bold">24×7</h1>
+<p class="display-4 fw-bold">24×7</p>
 
 <p>Support</p>
 
@@ -565,7 +580,7 @@ STATISTICS
 
 <div class="col-md-3">
 
-<h1 class="display-4 fw-bold">100%</h1>
+<p class="display-4 fw-bold">100%</p>
 
 <p>Silent Environment</p>
 
@@ -573,7 +588,7 @@ STATISTICS
 
 <div class="col-md-3">
 
-<h1 class="display-4 fw-bold">365</h1>
+<p class="display-4 fw-bold">365</p>
 
 <p>Days Open</p>
 
@@ -596,9 +611,8 @@ ABOUT SWAYAM
 
 <div class="col-lg-6">
 
-<img src="images/library-gallery1.png"
-class="img-fluid rounded shadow"
-alt="Swayam Library">
+<img src="images/library-gallery1.webp"
+class="img-fluid rounded shadow" alt="Green ceiling decor at Swayam Study Centre" width="941" height="1672" loading="lazy" decoding="async">
 
 </div>
 
@@ -689,29 +703,29 @@ GALLERY PREVIEW
 
 <div class="col-lg-3 col-md-6">
 
-<img src="images/library-gallery.png"
-class="img-fluid rounded shadow">
+<img src="images/library-gallery.webp"
+class="img-fluid rounded shadow" alt="Swayam Study Centre library interior and study cabins in Patna" width="941" height="1672" loading="lazy" decoding="async">
 
 </div>
 
 <div class="col-lg-3 col-md-6">
 
-<img src="images/library-gallery1.png"
-class="img-fluid rounded shadow">
+<img src="images/library-gallery1.webp"
+class="img-fluid rounded shadow" alt="Green ceiling decor at Swayam Study Centre" width="941" height="1672" loading="lazy" decoding="async">
 
 </div>
 
 <div class="col-lg-3 col-md-6">
 
-<img src="images/reading-hall.png"
-class="img-fluid rounded shadow">
+<img src="images/reading-hall.webp"
+class="img-fluid rounded shadow" alt="Individual study cubicles and reading hall at Swayam Library" width="940" height="1674" loading="lazy" decoding="async">
 
 </div>
 
 <div class="col-lg-3 col-md-6">
 
-<img src="images/premium-study-desk.png"
-class="img-fluid rounded shadow">
+<img src="images/premium-study-desk.webp"
+class="img-fluid rounded shadow" alt="Private study desk with LED lighting and overhead bookshelf" width="940" height="1674" loading="lazy" decoding="async">
 
 </div>
 
@@ -748,7 +762,8 @@ YOUTUBE VIDEO
 
 <iframe
 src="https://www.youtube.com/embed/SJw4rXA48uc"
-title="Swayam Study Centre"
+title="Swayam Study Centre library tour"
+loading="lazy"
 allowfullscreen>
 
 </iframe>
@@ -772,10 +787,10 @@ allowfullscreen>
 </p>
 
 <a href="https://www.youtube.com/@SwayamStudyBPSC"
-target="_blank"
+target="_blank" rel="noopener noreferrer"
 class="btn btn-danger btn-lg">
 
-<i class="fab fa-youtube"></i>
+<i class="fab fa-youtube" aria-hidden="true"></i>
 
 Visit YouTube
 
@@ -813,9 +828,9 @@ FACILITIES
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-chair fa-3x text-primary mb-3"></i>
+<i class="fas fa-chair fa-3x text-primary mb-3" aria-hidden="true"></i>
 
-<h4>Ergonomic Chair</h4>
+<h3 class="h4">Ergonomic Chair</h3>
 
 <p>
 
@@ -831,9 +846,9 @@ FACILITIES
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-laptop fa-3x text-success mb-3"></i>
+<i class="fas fa-laptop fa-3x text-success mb-3" aria-hidden="true"></i>
 
-<h4>Laptop Friendly Desk</h4>
+<h3 class="h4">Laptop Friendly Desk</h3>
 
 <p>
 
@@ -849,9 +864,9 @@ Laptop एवं Mobile Stand सहित Premium Desk।
 
 <div class="card shadow border-0 h-100 text-center p-4">
 
-<i class="fas fa-book fa-3x text-warning mb-3"></i>
+<i class="fas fa-book fa-3x text-warning mb-3" aria-hidden="true"></i>
 
-<h4>Reference Library</h4>
+<h3 class="h4">Reference Library</h3>
 
 <p>
 
@@ -902,9 +917,9 @@ TESTIMONIALS
 
 <div class="card shadow border-0 p-4 h-100 text-center">
 
-<i class="fas fa-user-circle fa-4x text-primary mb-3"></i>
+<i class="fas fa-user-circle fa-4x text-primary mb-3" aria-hidden="true"></i>
 
-<h4>Rahul Kumar</h4>
+<h3 class="h4">Rahul Kumar</h3>
 
 <p>
 
@@ -912,7 +927,7 @@ TESTIMONIALS
 
 </p>
 
-<div class="text-warning">
+<div class="text-warning" style="color:#8a6100 !important;" aria-label="5 out of 5 stars">
 
 ★★★★★
 
@@ -926,9 +941,9 @@ TESTIMONIALS
 
 <div class="card shadow border-0 p-4 h-100 text-center">
 
-<i class="fas fa-user-circle fa-4x text-success mb-3"></i>
+<i class="fas fa-user-circle fa-4x text-success mb-3" aria-hidden="true"></i>
 
-<h4>Neha Singh</h4>
+<h3 class="h4">Neha Singh</h3>
 
 <p>
 
@@ -936,7 +951,7 @@ TESTIMONIALS
 
 </p>
 
-<div class="text-warning">
+<div class="text-warning" style="color:#8a6100 !important;" aria-label="5 out of 5 stars">
 
 ★★★★★
 
@@ -950,9 +965,9 @@ TESTIMONIALS
 
 <div class="card shadow border-0 p-4 h-100 text-center">
 
-<i class="fas fa-user-circle fa-4x text-danger mb-3"></i>
+<i class="fas fa-user-circle fa-4x text-danger mb-3" aria-hidden="true"></i>
 
-<h4>Amit Raj</h4>
+<h3 class="h4">Amit Raj</h3>
 
 <p>
 
@@ -960,7 +975,7 @@ TESTIMONIALS
 
 </p>
 
-<div class="text-warning">
+<div class="text-warning" style="color:#8a6100 !important;" aria-label="5 out of 5 stars">
 
 ★★★★★
 
@@ -1035,6 +1050,7 @@ Contact Now
 <iframe
 
 src="https://www.google.com/maps?q=Jagdeo+Path+Patna&output=embed"
+title="Map showing Jagdeo Path, Patna"
 
 style="border:0;"
 
@@ -1054,6 +1070,8 @@ loading="lazy">
 
 </section>
 
+</main>
+
 <!-- ==========================================
 FOOTER
 ========================================== -->
@@ -1066,11 +1084,11 @@ FOOTER
 
 <div class="col-lg-4">
 
-<h3>
+<h2 class="h3">
 
 📚 स्वयं Study Centre
 
-</h3>
+</h2>
 
 <p>
 
@@ -1082,11 +1100,11 @@ Patna का Premium Study Centre एवं Library
 
 <div class="col-lg-4">
 
-<h4>
+<h2 class="h4">
 
 Quick Links
 
-</h4>
+</h2>
 
 <ul class="list-unstyled">
 
@@ -1104,29 +1122,29 @@ Quick Links
 
 <div class="col-lg-4">
 
-<h4>
+<h2 class="h4">
 
 Follow Us
 
-</h4>
+</h2>
 
 <a href="https://www.youtube.com/@SwayamStudyBPSC"
 
-target="_blank"
+target="_blank" rel="noopener noreferrer"
 
-class="btn btn-danger me-2">
+class="btn btn-danger me-2" aria-label="Visit Swayam on YouTube">
 
-<i class="fab fa-youtube"></i>
+<i class="fab fa-youtube" aria-hidden="true"></i>
 
 </a>
 
 <a href="https://wa.me/919905890763"
 
-target="_blank"
+target="_blank" rel="noopener noreferrer"
 
-class="btn btn-success">
+class="btn btn-success" aria-label="Contact Swayam on WhatsApp">
 
-<i class="fab fa-whatsapp"></i>
+<i class="fab fa-whatsapp" aria-hidden="true"></i>
 
 </a>
 
@@ -1152,14 +1170,15 @@ FLOATING WHATSAPP
 
 <a href="https://wa.me/919905890763"
 
-target="_blank"
+target="_blank" rel="noopener noreferrer"
 
+aria-label="Contact Swayam on WhatsApp"
 style="position:fixed;
 right:20px;
 bottom:20px;
 width:60px;
 height:60px;
-background:#25D366;
+background:#087443;
 color:white;
 border-radius:50%;
 display:flex;
@@ -1170,7 +1189,7 @@ text-decoration:none;
 box-shadow:0 10px 25px rgba(0,0,0,.3);
 z-index:9999;">
 
-<i class="fab fa-whatsapp"></i>
+<i class="fab fa-whatsapp" aria-hidden="true"></i>
 
 </a>
 
