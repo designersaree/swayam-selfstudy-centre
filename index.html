@@ -1181,7 +1181,21 @@ z-index:9999;">
 <!-- Custom JS -->
 
 <script src="js/script.js"></script>
+<script>
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('a[href]');
 
+  if (
+    link &&
+    link.hostname === 'wa.me' &&
+    typeof gtag === 'function'
+  ) {
+    gtag('event', 'whatsapp_enquiry', {
+      method: 'WhatsApp'
+    });
+  }
+});
+</script>
 </body>
 
 </html>
